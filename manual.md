@@ -69,6 +69,8 @@
  * Ctrl + Q : 切换启用状态
  * Ctrl + / : 切换注释状态
  * Ctrl + G : 新建分组
+ * Ctrl + Z : 撤销
+ * Ctrl + Y : 恢复
  * Ctrl + S : 保存hosts编辑结果
  * ESC : 隐藏到系统栏
  * F1 : 打开使用指南
