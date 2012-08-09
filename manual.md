@@ -85,6 +85,7 @@
 	# 这里是顶部公用区，不属于任何分组
 	
 	127.0.0.1	localhost
+	www.baidu.com	www.google.com
 	
 	# ==================== 公共绑定 ====================
 	127.0.0.1	www.google.com
