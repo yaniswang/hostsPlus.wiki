@@ -69,6 +69,7 @@
  * Ctrl + Q : 切换启用状态
  * Ctrl + / : 切换注释状态
  * Ctrl + G : 新建分组
+ * Ctrl + A : 全选
  * Ctrl + C : 复制
  * Ctrl + V : 粘贴
  * Ctrl + Z : 撤销
