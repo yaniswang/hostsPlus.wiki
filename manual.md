@@ -71,6 +71,7 @@
  * Ctrl + G : 新建分组
  * Ctrl + A : 全选
  * Ctrl + C : 复制
+ * Ctrl + X : 剪切
  * Ctrl + V : 粘贴
  * Ctrl + Z : 撤销
  * Ctrl + Y : 恢复
