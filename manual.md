@@ -78,7 +78,7 @@
  * Ctrl + S : 保存hosts编辑结果
  * Ctrl + F : 搜索
  * F3 : 搜索下一个
- * Shift F3 : 搜索上一个
+ * Shift + F3 : 搜索上一个
  * Ctrl + H : 替换
  * Ctrl + Shift + H : 全部替换
  * ESC : 隐藏到系统栏
