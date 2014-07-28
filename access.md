@@ -12,5 +12,5 @@ Windows
 Mac
 ========================
 
-1. 打开命令行，执行命令：`sudo chmod 777 /etc/hosts`
+1. 打开命令行，执行命令：`sudo chmod 666 /etc/hosts`
 1. 输入root用户密码，即可拥有权限修改hosts文件
