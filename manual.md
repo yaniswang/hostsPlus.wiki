@@ -64,6 +64,7 @@
  * Ctrl + C : 复制
  * Ctrl + X : 剪切
  * Ctrl + V : 粘贴
+ * Ctrl + Shift + F : 格式化
  * Ctrl + Z : 撤销
  * Ctrl + Y : 恢复
  * Ctrl + S : 保存hosts编辑结果
